@@ -11,4 +11,6 @@ Utility matchers for common redirects:
  * `expect('http://example.com').to redirect_to_add_trailing_slash`
 
 There is also support for making assertions about page you are redirected to:
- * `expect('http://example.com').to redirect_https_to_http.then redirect_to_add_trailing_slash.then be_successful`
+```
+expect('http://example.com').to redirect_https_to_http.then redirect_to_add_trailing_slash.then be_successful
+```
