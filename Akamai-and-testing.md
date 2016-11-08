@@ -1,4 +1,4 @@
-When your site uses [Akamai](https://www.akamai.com/), your users connect directly to their closest Akamai server to reach your website. 
+When your site uses [Akamai](https://www.akamai.com/), your users connect directly to their closest Akamai server to reach your website. Akamai then contacts your application server to fetch the website, applying any rules you have configured before returning the page.
 
 This means that the first part of your site infrastructure isn't managed directly in code - it's managed via an admin panel.
 
